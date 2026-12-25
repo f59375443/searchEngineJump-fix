@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name           searchEngineJump 搜索引擎快捷跳转（fix）
 // @namespace      https://github.com/f59375443/searchEngineJump-fix
-// @version        5.26.11.7
+// @version        0.1
 // @description    方便的在各个搜索引擎之间跳转,增加可视化设置菜单,能更友好的自定义设置
 // @author         f59375443
 // @contributor    NLF, 锐经, iqxin

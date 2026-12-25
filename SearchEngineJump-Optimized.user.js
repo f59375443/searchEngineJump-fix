@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name           searchEngineJump 搜索引擎快捷跳转（fix）
 // @namespace      https://github.com/f59375443/searchEngineJump-fix
-// @version        0.1
+// @version        0.2
 // @description    方便的在各个搜索引擎之间跳转,增加可视化设置菜单,能更友好的自定义设置
 // @author         f59375443
 // @contributor    NLF, 锐经, iqxin
@@ -3977,8 +3977,8 @@
                 btnEle.id = "btnEle"
 
                 var btnStr = "<div class='btnEleLayer'>" +
-                            "<span class='feedback' title='在 GreasyFork 进行反馈'><a target='_blank' href='https://greasyfork.org/zh-CN/scripts/27752-searchenginejump'>Greasy Fork</a></span>" +
-                            "<span class='feedback' title='在 Github 进行反馈'><a target='_blank' href='https://github.com/qxinGitHub/searchEngineJump'>GitHub</a></span>" +
+                            "<span class='feedback' title='在 GreasyFork 进行反馈'><a target='_blank' href='https://greasyfork.org/zh-CN/scripts/612923'>Greasy Fork</a></span>" +
+                            "<span class='feedback' title='在 Github 进行反馈'><a target='_blank' href='https://github.com/f59375443/searchEngineJump-fix'>GitHub</a></span>" +
                             "<span id='xin-allOpen' title='后台打开该搜索分类的所有网站'>" +
                                 "<label>一键搜索<input id='iqxin-allOpen-item' type='checkbox' name='' " +
                                     allOpen_checked +
@@ -4178,7 +4178,7 @@
                         '<select> ' +
                     "</span>" +
                     "<br/><br/>" +
-                    "<span style=''><a target='_blank' style='color:#999;' href='https://greasyfork.org/zh-CN/scripts/27752-searchenginejump'>相关使用说明</a></span>" +
+                    "<span style=''><a target='_blank' style='color:#999;' href='https://greasyfork.org/zh-CN/scripts/612923'>相关使用说明</a></span>" +
                     "&nbsp;&nbsp;&nbsp&nbsp&nbsp&nbsp&nbsp;" +
                     "<button id='addItemBoxEnter' class='addItemBoxEnter addItemBoxBtn iqxin-enterBtn'>确定</button>&nbsp;&nbsp;&nbsp&nbsp&nbsp;&nbsp" +
                     "<button id='addItemBoxCancel' class='addItemBoxCancel addItemBoxBtn iqxin-closeBtn'>取消</button>" +
